@@ -1,0 +1,1 @@
+public enum CashDeskStatus { OPENED, CLOSED, MAINTENANCE }
